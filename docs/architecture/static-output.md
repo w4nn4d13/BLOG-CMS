@@ -11,4 +11,4 @@
 
 ## Site URL
 
-`site` is taken from `SITE.siteURL` (`https://w4nn4d13.in`). Canonical URLs, sitemap entries and feed links are built from it.
+`site` is taken from `SITE.siteURL` (`https://blog.w4nn4d13.in`). Canonical URLs, sitemap entries and feed links are built from it.

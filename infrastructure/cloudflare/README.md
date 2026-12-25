@@ -1,8 +1,8 @@
 # Domain routing
 
-The primary website uses its original Netlify project, with `w4nn4d13.in` set as
-the primary domain and `w4nn4d13.tech` retained as an alias. Cloudflare redirects
-old apex/www requests and new www requests to the new apex.
+The blog is hosted on GitHub Pages at `blog.w4nn4d13.in`, a DNS-only CNAME to
+`w4nn4d13.github.io`. `.github/workflows/deploy.yml` publishes it on every push to
+`main`. The custom domain is set in the repository's Pages settings.
 
 The advisory and AttackGraph websites remain on their original Netlify projects.
 `netlify-subdomain-router` forwards their `.in` requests to the corresponding
