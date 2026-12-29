@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Attack Path Analysis"
-description: "A methodical walkthrough of an AD attack chain — from unauthenticated recon to full domain compromise via AS-REP roasting, DCSync, and pass-the-hash."
+description: "One IP address and no credentials: that is all this attack starts with. Four misconfigurations later, it ends with Domain Administrator access. Here is each step, and how to detect and stop it."
 date: 2026-07-01
 author: "w4nn4d13"
 category: "Security Research"

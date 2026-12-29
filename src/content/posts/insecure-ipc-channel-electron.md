@@ -1,6 +1,6 @@
 ---
 title: "Insecure IPC Channel Allows Sensitive System Data Exfiltration to Arbitrary External Endpoints"
-description: "An Electron application's IPC handler accepted attacker-controlled destination URLs from the renderer process, enabling full credential and system data exfiltration to arbitrary external endpoints via a single IPC message."
+description: "One message from a compromised page could make this Electron app send its API keys, logs and system data to any server. The main process never checked the destination. Here is the bug, the attack and five fixes."
 date: 2026-06-13
 author: "w4nn4d13"
 category: "Security Research"
