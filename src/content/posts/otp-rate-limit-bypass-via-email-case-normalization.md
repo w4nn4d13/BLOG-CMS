@@ -1,6 +1,6 @@
 ---
 title: "OTP Rate Limit Bypass via Email Case Normalization"
-description: "How inconsistent email normalization between the rate limiter and delivery logic allows unlimited OTP requests — a classic normalization-mismatch bug."
+description: "One capital letter can reset an OTP rate limit. If the limiter treats User@example.com and user@example.com as different accounts but mail delivery does not, the cap stops working. Here is why it happens and how to fix it."
 date: 2026-07-29
 author: "w4nn4d13"
 category: "Web Application Security"

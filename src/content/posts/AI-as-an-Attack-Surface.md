@@ -1,6 +1,6 @@
 ---
 title: "AI as an Attack Surface"
-description: "A security-focused analysis of how AI agents, tool integrations, prompts, memory, and delegated permissions can create new attack paths across modern applications."
+description: "An attacker may not need to break your AI model. Influencing an agent that already has legitimate access can be enough. This guide covers how those attacks work and how to limit the damage."
 date: "2026-08-25"
 author: "w4nn4d13"
 category: "AI Security"
